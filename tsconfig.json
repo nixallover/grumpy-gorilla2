@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/grumpy-gorilla-e2e"
+    },
+    {
+      "path": "./apps/grumpy-gorilla"
+    }
+  ]
+}
